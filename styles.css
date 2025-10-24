@@ -1,0 +1,280 @@
+.hero-banner{
+    background: url(../img/img.fondo.jpg) no-repeat center center;
+    background-size: cover;
+    padding: 100px 0;
+    color: white;
+    text-align: center;
+}
+
+CSS
+
+/* ========================================================= */
+/* ESTILOS GENERALES Y RESETEO */
+/* ========================================================= */
+* {
+    /* Facilita el cálculo de anchos y paddings */
+    box-sizing: border-box; 
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    /* Color de texto principal */
+    color: darkslategrey;
+    /* Color de fondo general (gris muy claro) */
+    background-color: whitesmoke; 
+}
+
+/* Contenedor central: limita el ancho del contenido y lo centra */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    overflow: hidden; 
+}
+
+/* Estilo para los botones principales (Azul fuerte) */
+.btn-info {
+    background-color: blue;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    display: inline-block; 
+}
+
+.btn-info:hover {
+    background-color: darkblue; /* Azul más oscuro al pasar el mouse */
+}
+
+.subtitle {
+    font-size: 1.1em;
+    color: gray;
+    margin-bottom: 40px;
+    display: block;
+}
+
+/* ========================================================= */
+/* CABECERA (HEADER) Y NAVEGACIÓN - Diseño de barra azul */
+/* ========================================================= */
+.main-header {
+    /* Fondo azul oscuro, como en las fotos */
+    background-color: darkblue; 
+    padding: 10px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.main-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap; 
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    height: 150px; 
+    margin-right: 10px;
+    padding-left: 40px;
+}
+
+.logo h1 {
+    font-size: 24px;
+    color: white; /* Letras blancas en la barra azul */
+    margin: 0;
+    font-weight: bold;
+}
+
+/* Navegación */
+.main-nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap; 
+}
+
+.main-nav ul li {
+    position: relative;
+    margin-left: 20px;
+}
+
+.main-nav ul li a {
+    text-decoration: none;
+    color: white; /* Letras blancas */
+    padding: 10px 0;
+    display: block;
+    transition: color 0.3s ease;
+    font-weight: bold;
+}
+
+.main-nav ul li a:hover {
+    color: skyblue; /* Resaltado con un azul claro */
+}
+
+/* Botón de Acceso para Clientes */
+.access-link a {
+    background-color: white;
+    color: darkblue; 
+    padding: 5px 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    white-space: nowrap; 
+    font-size: 0.9em;
+}
+
+/* Dropdown Menu */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: white; 
+    min-width: 200px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1; 
+    border-top: 3px solid blue; 
+}
+
+.dropdown-content a {
+    color: darkslategrey !important; 
+    padding: 12px 16px;
+    font-weight: normal !important;
+}
+
+.dropdown-content a:hover {
+    background-color: whitesmoke; 
+    color: blue !important;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* ========================================================= */
+/* ESTILOS DE PÁGINAS INTERNAS (Barra Azul de Título) */
+/* ========================================================= */
+
+.internal-header {
+    /* Barra de título de página interna (Nosotros, Mi Equipo, etc.) */
+    background-color: darkblue; 
+    color: white;
+    padding: 40px 0;
+    text-align: center;
+    border-bottom: 5px solid skyblue; 
+}
+
+.internal-header h2 {
+    font-size: 2.8em;
+    margin: 0;
+}
+
+/* Contenido Detallado de las páginas internas (Fondo Blanco) */
+.content-detail {
+    padding: 60px 0;
+    background-color: white; 
+}
+
+.content-detail h3 {
+    color: darkblue;
+    font-size: 2em;
+    border-bottom: 2px solid lightgray;
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+}
+
+/* Estilo para el botón de regreso a Inicio que estará al final de cada página */
+.back-to-home {
+    text-align: center;
+    margin-top: 50px;
+    padding-top: 30px;
+    border-top: 1px dashed lightgray;
+}
+
+/* Contenido Detallado Específico de Mi Equipo (para mi-equipo.html) */
+.team-grid {
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+    gap: 30px; 
+    text-align: center;
+}
+
+.team-member {
+    background-color: white; 
+    padding: 30px; 
+    border-radius: 8px; 
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.team-member img {
+    width: 150px; 
+    height: 150px; 
+    border-radius: 50%; 
+    object-fit: cover; 
+    margin-bottom: 20px; 
+    border: 4px solid blue;
+}
+
+.team-member h4 {
+    color: blue;
+}
+
+/* ========================================================= */
+/* PIE DE PÁGINA (FOOTER) */
+/* ========================================================= */
+.main-footer {
+    background-color: darkblue; /* Fondo azul oscuro */
+    color: white;
+    padding: 30px 0;
+    text-align: center;
+    font-size: 0.9em;
+}
+
+.main-footer .footer-links {
+    margin-bottom: 20px;
+}
+
+.main-footer .footer-links a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    transition: color 0.3s ease;
+}
+
+.main-footer .footer-links a:hover {
+    color: skyblue;
+}
+
+/* ========================================================= */
+/* RESPONSIVE DESIGN */
+/* ========================================================= */
+@media (max-width: 900px) {
+    .main-header .container {
+        flex-direction: column;
+    }
+    .main-nav ul {
+        justify-content: center;
+        margin-bottom: 15px;
+    }
+}
+
+@media (max-width: 600px) {
+    .main-nav ul {
+        flex-direction: column;
+        width: 100%;
+    }
+    .internal-header h2 {
+        font-size: 2em;
+    }
+    .footer-links a {
+        display: block;
+        margin: 5px 0;
+    }
+}
